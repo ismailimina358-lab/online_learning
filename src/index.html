@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<!-- Tailwind CSS compiled file -->
+<link href="output.css" rel="stylesheet">
+
+<!-- JavaScript file -->
+<script src="./main.js" defer ></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white">
+
+<!-- Main Layout -->
+<div class="min-h-screen flex">
+
+<!-- Sidebar -->
+<aside id="sidebar"
+class="hidden md:block w-64 bg-white dark:bg-gray-800 shadow-lg p-6 shrink-0">
+
+<h1 class="text-2xl font-bold text-blue-600 mb-10">
+LearnHub
+</h1>
+
+<nav class="space-y-3">
+    <img src="Images/girl.png" class="size-28 rounded-full" alt="Student Profile">
+    <h1 class="pl-4">Mina Ismaili</h1>
+
+<a href="#dashboard"
+class="block p-3 rounded-lg bg-blue-100 text-blue-700 font-semibold">
+Dashboard
+</a>
+
+<a href="#courses"
+class="block p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
+My Courses
+</a>
+
+<a href="#resources"
+class="block p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
+Resources
+</a>
+
+<a href="#notes-section"
+class="block p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
+My Notes
+</a>
+
+<a href="#pdf-section"
+class="block p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700">
+My PDF
+</a>
+
+<a class="block rounded-xl px-4 py-3 hover:bg-slate-100 dark:hover:bg-slate-800" href="#certificates">My Certificates</a>
+
+</nav>
+
+<div class="mt-16 border-t pt-5 border-gray-200 dark:border-gray-700">
+<p class="text-sm text-gray-500">Student Account</p>
+<p class="text-sm text-gray-500">ismailimina358@gmail.com</p>
+<h3 class="font-bold mt-2">Mina Ismaili</h3>
+<p class="text-xs text-gray-400">Frontend Developer</p>
+
+</div>
+
+</aside>
+
+<!-- Main Content -->
+<main id="dashboard" class="flex-1 min-w-0 p-4 md:p-8">
+
+<!-- Header -->
+<header class="flex flex-wrap items-center justify-between gap-4 mb-8">
+
+<div class="flex items-center gap-3">
+
+<button id="mobileMenuButton"
+class="md:hidden bg-white dark:bg-gray-800 p-2 rounded-lg shadow">
+☰
+</button>
+
+<div>
+<h2 class="text-2xl font-bold">Dashboard</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm">
+Welcome back, Mina!
+</p>
+</div>
+
+</div>
+
+<div class="flex items-center gap-3">
+  <button id="openLogin" class="rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700" type="button">Login</button>
+
+<button id="themeToggle"
+class="bg-gray-200 dark:bg-gray-700 px-4 py-2 rounded-lg">
+🌙 / ☀️
+</button>
+
+<div class="bg-blue-100 text-blue-700 rounded-full w-10 h-10 flex items-center justify-center font-bold">
+M
+</div>
+
+</div>
+
+</header>
+
+<!-- Welcome Banner -->
+<section class="bg-blue-600 text-white rounded-2xl p-6 md:p-8 mb-8">
+
+<h2 class="text-2xl md:text-3xl font-bold mb-3">
+Start Learning Today!
+</h2>
+
+<p class="text-blue-100 mb-5">
+Improve your skills and explore new knowledge
+with our online learning platform.
+</p>
+
+<a href="#courses"
+class="inline-block bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50">
+Explore Courses
+</a>
+
+</section>
+
+<!-- Statistics -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<p class="text-gray-500 dark:text-gray-400">My Courses</p>
+<h2 class="text-3xl font-bold text-blue-600 mt-2">03</h2>
+</div>
+
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<p class="text-gray-500 dark:text-gray-400">Completed Lessons</p>
+<h2 class="text-3xl font-bold text-green-500 mt-2">12</h2>
+</div>
+
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+<p class="text-gray-500 dark:text-gray-400">Learning Hours</p>
+<h2 class="text-3xl font-bold text-purple-600 mt-2">24</h2>
+</div>
+
+</section>
+
+<!-- Courses Section -->
+<section id="courses" class="mb-12">
+
+<div class="flex flex-wrap justify-between items-center gap-4 mb-6">
+
+<div>
+<h2 class="text-2xl font-bold">My Courses</h2>
+<p class="text-gray-500 dark:text-gray-400 text-sm mt-1">
+Continue your learning journey
+</p>
+</div>
+
+<!-- Search -->
+<input
+type="search"
+id="searchInput"
+placeholder="Search courses..."
+class="w-full sm:w-64 p-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 outline-none focus:ring-2 focus:ring-blue-500"
+>
+
+</div>
+
+<!-- Course Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+<!-- HTML Course -->
+<div class="course-card bg-white dark:bg-gray-800 rounded-xl shadow-sm overflow-hidden">
+
+<div class="h-40 bg-orange-100 flex items-center justify-center">
+<span class="text-6xl font-bold text-orange-600">HTML</span>
+</div>
+
+<div class="p-5">
+
+<span class="text-xs bg-orange-100 text-orange-700 px-3 py-1 rounded-full">
+Beginner
+</span>
+
+<h3 class="text-xl font-bold mt-4 mb-2">
+HTML Fundamentals
+</h3>
+
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">
+Learn the structure of web pages using HTML.
+</p>
+
+<div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2 mb-3">
+<div class="bg-orange-500 h-2 rounded-full w-3/4"></div>
+</div>
+
+<p class="text-sm text-gray-500 mb-4">
+Progress: 75%
+</p>
+
+<button
+class="view-course-btn w-full bg-orange-500 text-white py-3 rounded-lg hover:bg-orange-600"
+data-title="HTML Fundamentals"
+data-description="Learn HTML elements, headings, paragraphs, links, images, forms and semantic HTML.">
+
+View Course
+
+</button>
+
+</div>
+</div>
+
+<!-- CSS Course -->
+<div class="course-card bg-white dark:bg-gray-800 rounded-xl shadow-sm overflow-hidden">
+
+<div class="h-40 bg-blue-100 flex items-center justify-center">
+<span class="text-6xl font-bold text-blue-600">CSS</span>
+</div>
+
+<div class="p-5">
+
+<span class="text-xs bg-blue-100 text-blue-700 px-3 py-1 rounded-full">
+Intermediate
+</span>
+
+<h3 class="text-xl font-bold mt-4 mb-2">
+CSS & Tailwind CSS
+</h3>
+
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">
+Design beautiful and responsive websites.
+</p>
+
+<div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2 mb-3">
+<div class="bg-blue-500 h-2 rounded-full w-1/2"></div>
+</div>
+
+<p class="text-sm text-gray-500 mb-4">
+Progress: 50%
+</p>
+
+<button
+class="view-course-btn w-full bg-blue-600 text-white py-3 rounded-lg hover:bg-blue-700"
+data-title="CSS & Tailwind CSS"
+data-description="Learn CSS properties, Flexbox, Grid, responsive design and Tailwind CSS utilities.">
+
+View Course
+
+</button>
+
+</div>
+</div>
+
+<!-- JavaScript Course -->
+<div class="course-card bg-white dark:bg-gray-800 rounded-xl shadow-sm overflow-hidden">
+
+<div class="h-40 bg-yellow-100 flex items-center justify-center">
+<span class="text-6xl font-bold text-yellow-600">JS</span>
+</div>
+
+<div class="p-5">
+
+<span class="text-xs bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full">
+Beginner
+</span>
+
+<h3 class="text-xl font-bold mt-4 mb-2">
+JavaScript Basics
+</h3>
+
+<p class="text-gray-500 dark:text-gray-400 text-sm mb-4">
+Make your websites interactive with JavaScript.
+</p>
+
+<div class="bg-gray-200 dark:bg-gray-700 rounded-full h-2 mb-3">
+<div class="bg-yellow-500 h-2 rounded-full w-1/4"></div>
+</div>
+
+<p class="text-sm text-gray-500 mb-4">
+Progress: 25%
+</p>
+
+<button
+class="view-course-btn w-full bg-yellow-500 text-white py-3 rounded-lg hover:bg-yellow-600"
+data-title="JavaScript Basics"
+data-description="Learn variables, data types, functions, conditions, loops and DOM manipulation.">
+
+View Course
+
+</button>
+
+</div>
+</div>
+
+</div>
+
+<p id="noResults" class="hidden text-center text-gray-500 mt-6">
+No courses found!
+</p>
+
+</section>
+
+<!-- Learning Resources -->
+<section id="resources" class="mb-12">
+
+<h2 class="text-2xl font-bold mb-6">
+Learning Resources
+</h2>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+<a href="https://www.w3schools.com/"
+target="_blank"
+rel="noopener noreferrer"
+class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md">
+
+<h3 class="text-lg font-bold text-green-600 mb-2">
+W3Schools
+</h3>
+
+<p class="text-sm text-gray-500 dark:text-gray-400">
+Learn HTML, CSS, JavaScript and other technologies.
+</p>
+
+</a>
+
+<a href="https://tailwindcss.com/docs"
+target="_blank"
+rel="noopener noreferrer"
+class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md">
+
+<h3 class="text-lg font-bold text-blue-600 mb-2">
+Tailwind CSS
+</h3>
+
+<p class="text-sm text-gray-500 dark:text-gray-400">
+Official documentation and learning resources.
+</p>
+
+</a>
+
+<a href="https://developer.mozilla.org/"
+target="_blank"
+rel="noopener noreferrer"
+class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm hover:shadow-md">
+
+<h3 class="text-lg font-bold text-purple-600 mb-2">
+MDN Web Docs
+</h3>
+
+<p class="text-sm text-gray-500 dark:text-gray-400">
+Explore web development guides and references.
+</p>
+
+</a>
+
+</div>
+
+</section>
+
+<!-- Notes Section -->
+<section id="notes-section" class="mb-12">
+
+<h2 class="text-2xl font-bold mb-6">
+My Learning Notes
+</h2>
+
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+
+<label for="notes" class="block font-semibold mb-3">
+Write your notes:
+</label>
+
+<textarea
+id="notes"
+placeholder="Write something you learned today..."
+class="w-full p-4 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 outline-none focus:ring-2 focus:ring-blue-500"
+></textarea>
+
+<button
+id="saveNote"
+class="bg-blue-600 text-white px-6 py-3 rounded-lg mt-4 hover:bg-blue-700">
+
+Save Note
+
+</button>
+
+<div class="mt-8">
+
+<h3 class="font-bold text-lg mb-4">
+Saved Notes
+</h3>
+
+<div id="savedNotes">
+<!-- Saved notes appear here -->
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PDF Library -->
+<section id="pdf-section" class="mb-12">
+
+<h2 class="text-2xl font-bold mb-6">
+PDF Library
+</h2>
+
+<div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-sm">
+
+<div class="flex flex-wrap items-center justify-between gap-4">
+
+<div>
+<h3 class="font-bold text-lg">
+Tailwind CSS Beginner Guide
+</h3>
+
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-2">
+A two-page learning guide for beginners.
+</p>
+</div>
+
+<a
+href="./pdf/tailwind-guide.pdf"
+target="_blank"
+class="bg-red-500 text-white px-5 py-3 rounded-lg hover:bg-red-600">
+
+Open PDF
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="certificates" class="mb-12">
+        <h2 class="mb-2 text-2xl font-bold">My Certificates</h2>
+        <p class="mb-6 text-sm text-slate-500 dark:text-slate-400">Sample course completion certificate</p>
+        <div class="max-w-2xl rounded-xl bg-white p-6 shadow-sm dark:bg-slate-900">
+          <div id="certificatePreview" class="certificate-print border-4 border-double border-blue-500 p-6 text-center">
+            <p class="font-bold uppercase tracking-widest text-blue-600">Certificate of Completion</p>
+            <div class="my-5 text-4xl">🏆</div>
+            <p class="text-sm text-slate-500">This certificate is presented to</p>
+            <h3 class="my-3 text-2xl font-bold">Mina Ismaili</h3>
+            <p class="text-sm text-slate-600">For completing the sample course</p>
+            <h4 class="my-3 text-xl font-bold text-blue-600">HTML Fundamentals</h4>
+            <p class="text-xs text-slate-500">LearnHub Online Learning Platform</p>
+            <div class="mt-6 border-t border-slate-300 pt-3"><p class="text-xs text-slate-500">Sample Certificate ID: LH-HTML-001</p></div>
+          </div>
+          <button id="printCertificate" class="mt-5 w-full rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700">Print Certificate</button>
+        </div>
+      </section>
+
+
+
+<!-- Footer -->
+<footer class="border-t border-gray-200 dark:border-gray-700 pt-6 text-center">
+
+<p class="text-sm text-gray-500 dark:text-gray-400">
+© 2026 LearnHub | Designed by Mina Ismaili
+</p>
+
+<p class="text-xs text-gray-400 mt-2">
+Learn something new every day.
+</p>
+
+</footer>
+
+</main>
+
+</div>
+
+
+
+<!-- Course Details Modal -->
+<div id="courseModal"
+class="hidden fixed inset-0 bg-black/50 items-center justify-center p-4">
+
+<div class="bg-white dark:bg-gray-800 rounded-xl p-6 w-full max-w-md shadow-xl">
+
+<div class="flex justify-between items-center mb-5">
+
+<h2 id="modalTitle" class="text-xl font-bold">
+Course Details
+</h2>
+
+<button id="closeModal"
+class="text-gray-500 hover:text-red-500 text-2xl">
+×
+</button>
+
+</div>
+
+<p id="modalDescription"
+class="text-gray-600 dark:text-gray-300 leading-7">
+Course description will appear here.
+</p>
+
+</div>
+</div>
+
+<!-- Login modal: demo interface only, not real authentication -->
+  <div id="loginModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 p-4">
+    <div class="w-full max-w-md rounded-2xl bg-white p-8 shadow-xl dark:bg-slate-900">
+      <div class="mb-6 text-center"><h2 class="text-2xl font-bold text-blue-600">Welcome Back!</h2><p class="mt-2 text-sm text-slate-500">Login to your learning account</p></div>
+      <form id="loginForm" class="space-y-5">
+        <div><label for="loginEmail" class="mb-2 px-4 block font-semibold">Email Address</label><input type="email" id="loginEmail" placeholder="example@email.com" required class="w-full rounded-lg border border-slate-300 bg-white p-3 outline-none focus:ring-2 focus:ring-blue-500 dark:border-slate-700 dark:bg-slate-800"></div>
+        <div><label for="loginPassword" class="mb-2 px-4 block font-semibold">Password</label><input type="password" id="loginPassword" placeholder="Enter your password" required minlength="6" class="w-full rounded-lg border border-slate-300 bg-white p-3 outline-none focus:ring-2 focus:ring-blue-500 dark:border-slate-700 dark:bg-slate-800"></div>
+        <button type="submit" class="w-full px-4 rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-700">Login</button>
+        <p id="loginMessage" class="hidden text-center text-sm"></p>
+      </form>
+      <button id="closeLogin" class="mt-4 w-full px-4 rounded-lg bg-slate-200 py-3 text-slate-700 hover:bg-slate-300 dark:bg-slate-700 dark:text-white" type="button">Close</button>
+      <p class="mt-3 text-center text-xs text-slate-500">Demo form only. No account or password is verified.</p>
+    </div>
+  </div>
+
+</body>
+</html>
